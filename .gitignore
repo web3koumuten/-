@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Build output
+/.next/
+/out/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# Next.js
+next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite WAL temporary files
+data/*.db-shm
+data/*.db-wal
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
