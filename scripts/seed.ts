@@ -70,6 +70,7 @@ const areas = [
   { name: '横浜市', prefecture: '神奈川県' },
   { name: '川崎市', prefecture: '神奈川県' },
   { name: 'さいたま市', prefecture: '埼玉県' },
+  { name: '盛岡市', prefecture: '岩手県' },
 ]
 
 const insertArea = db.prepare('INSERT INTO areas (name, prefecture) VALUES (?, ?)')
@@ -131,6 +132,12 @@ const supermarketData: Record<string, { name: string; color: string; address: st
     { name: 'イオン 大宮店', color: '#dc2626', address: 'さいたま市大宮区桜木町1-1-1' },
     { name: 'マルエツ 浦和店', color: '#ea580c', address: 'さいたま市浦和区仲町2-2-2' },
     { name: 'OK スーパー 与野店', color: '#7c3aed', address: 'さいたま市中央区本町3-3-3' },
+  ],
+  '盛岡市': [
+    { name: 'イオン 盛岡店', color: '#dc2626', address: '盛岡市前潟4-1-1' },
+    { name: 'マイヤ 盛岡店', color: '#0369a1', address: '盛岡市大通1-2-3' },
+    { name: 'ユニバース 盛岡南店', color: '#16a34a', address: '盛岡市永井10-1-1' },
+    { name: 'ベルフ 厨川店', color: '#b45309', address: '盛岡市厨川1-3-5' },
   ],
 }
 
@@ -267,6 +274,9 @@ const storeModifiers: Record<string, number> = {
   'クイーンズ伊勢丹': 1.15,
   'ヨークマート': 1.0,
   'トレッサ横浜': 1.05,
+  'マイヤ': 0.96,
+  'ユニバース': 0.94,
+  'ベルフ': 0.92,
 }
 
 function getModifier(storeName: string): number {
